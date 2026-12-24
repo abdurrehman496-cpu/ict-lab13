@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Explore the seasonal Italian-inspired menu and story of Olive & Ember, a fictional neighborhood trattoria.">
+  <title>Olive & Ember | Neighborhood Trattoria</title>
+  <link rel="stylesheet" href="styles.css">
+  <style>
+    /* Page-specific decorative detail */
+    .hero-kicker::before { content: ""; width: 26px; height: 1px; background: currentColor; }
+  </style>
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header" id="top">
+    <div class="header-inner">
+      <a class="brand" href="#top" aria-label="Olive and Ember home">
+        <span class="brand-mark" aria-hidden="true">✳</span>
+        <span>Olive <i>&</i> Ember</span>
+      </a>
+      <nav aria-label="Main navigation">
+        <a href="#menu">Menu</a>
+        <a href="#story">Our story</a>
+        <a class="nav-contact" href="#contact">Contact <span aria-hidden="true">↗</span></a>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow hero-kicker">Neighborhood trattoria</p>
+        <h1 id="hero-title">A little taste<br>of <em>Italy.</em></h1>
+        <p class="hero-description">Handmade pasta, bright seasonal plates, and the warmth of a table shared.</p>
+        <a class="button" href="#menu">Explore the menu <span aria-hidden="true">↗</span></a>
+      </div>
+      <div class="hero-art">
+        <img src="assets/images/pasta-hero.svg" alt="Illustration of a plate of tomato and basil pasta on a warm terracotta table">
+        <span class="art-caption">01 / From the kitchen</span>
+      </div>
+    </section>
+    <section class="menu-section section-wrap" id="menu" aria-labelledby="menu-title">
+      <div class="section-heading">
+        <div><p class="eyebrow">The kitchen</p><h2 id="menu-title">On the menu</h2></div>
+        <p class="section-intro">A small selection inspired by the Italian table.</p>
+      </div>
+      <div class="filters" role="group" aria-label="Filter menu by category">
+        <button type="button" class="filter active" data-filter="all" aria-pressed="true">All plates</button>
+        <button type="button" class="filter" data-filter="starter" aria-pressed="false">Starters</button>
+        <button type="button" class="filter" data-filter="main" aria-pressed="false">Mains</button>
+        <button type="button" class="filter" data-filter="dessert" aria-pressed="false">Desserts</button>
+      </div>
+      <p id="filter-status" class="sr-only" aria-live="polite"></p>
+      <div class="menu-grid">
+        <article class="dish" data-category="starter">
+          <div class="dish-image"><img src="assets/images/bruschetta.svg" alt="Illustrated tomato bruschetta"></div>
+          <div class="dish-title"><h3>Tomato bruschetta</h3><span style="font-weight: 700;">$9</span></div>
+          <p>Grilled sourdough, ripe tomatoes, basil, and olive oil.</p>
+          <span class="tag">Starter</span>
+        </article>
+        <article class="dish" data-category="main">
+          <div class="dish-image"><img src="assets/images/pasta-hero.svg" alt="Illustrated tomato and basil pasta"></div>
+          <div class="dish-title"><h3>Rigatoni al pomodoro</h3><span>$18</span></div>
+          <p>Rigatoni tossed with slow-cooked tomato sauce and fresh basil.</p>
+          <span class="tag">Main</span>
+        </article>
+        <article class="dish" data-category="dessert">
+          <div class="dish-image"><img src="assets/images/tiramisu.svg" alt="Illustrated slice of cocoa-dusted tiramisu"></div>
+          <div class="dish-title"><h3>Classic tiramisu</h3><span>$10</span></div>
+          <p>Espresso-soaked ladyfingers layered with mascarpone and cocoa.</p>
+          <span class="tag">Dessert</span>
+        </article>
+      </div>
+    </section>
+    <section class="story section-wrap" id="story" aria-labelledby="story-title">
+      <div><p class="eyebrow">Our story</p><h2 id="story-title">Made for sharing.</h2></div>
+      <p>Olive & Ember is a fictional neighborhood trattoria inspired by the comfort of Italian home cooking. Our menu celebrates simple ingredients, seasonal flavors, and generous hospitality.</p>
+    </section>
+    <section class="contact section-wrap" id="contact" aria-labelledby="contact-title">
+      <div>
+        <p class="eyebrow">Get in touch</p><h2 id="contact-title">Contact us</h2>
+        <p>Questions about the menu? Try the contact form below.</p>
+        <p class="contact-detail">Email: hello@oliveandember.example</p>
+      </div>
+      <form id="contact-form">
+        <label for="name">Your name</label>
+        <input id="name" name="name" autocomplete="name" required minlength="2" maxlength="80">
+        <label for="email">Email address</label>
+        <input id="email" name="email" type="email" autocomplete="email" required maxlength="254">
+        <label for="message">Message</label>
+        <textarea id="message" name="message" required minlength="10" maxlength="2000" rows="4"></textarea>
+        <button class="button" type="submit">Submit message <span aria-hidden="true">↗</span></button>
+        <p class="form-note">Demo form only. Messages are not sent or stored.</p>
+        <p id="form-status" role="status"></p>
+      </form>
+    </section>
+  </main>
+  <footer><div class="footer-inner"><span>Olive & Ember</span><span>Student project · Fictional restaurant</span><a href="#top">Back to top ↑</a></div></footer>
+</body>
+</html>
